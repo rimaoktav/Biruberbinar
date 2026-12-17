@@ -5,7 +5,7 @@ Aplikasi web **BIRUBERBINAR** merupakan Sistem Informasi Pemesanan Produk Handma
 Aplikasi menyediakan layanan katalog produk, pemesanan produk custom, pengelolaan pesanan, pembayaran, serta galeri hasil karya pelanggan.
 
 ---
-## 5. Cara Menjalankan Aplikasi
+## Cara Menjalankan Aplikasi
 
 ### Metode 1 – Menggunakan run.bat (Windows)
 
@@ -86,7 +86,7 @@ Apabila port 8080 sedang digunakan, aplikasi akan mencoba menggunakan port berik
 
 ---
 
-## 6. Akun Demo
+## Akun Demo
 
 Aplikasi menyediakan akun demo untuk mencoba fitur pelanggan dan administrator.
 
@@ -110,7 +110,7 @@ Gunakan akun tersebut untuk mencoba fitur sesuai hak akses masing-masing.
 
 ---
 
-## 9. Menghentikan Aplikasi
+## Menghentikan Aplikasi
 
 Untuk menghentikan server:
 
